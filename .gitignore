@@ -1,0 +1,24 @@
+# Rust / Cargo
+target/
+debug/
+**/*.rs.bk
+*.pdb
+
+# Uncomment if you don't want to track Cargo.lock (recommended to keep tracked for binaries)
+# Cargo.lock
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment variables
+.env
+.env.local
